@@ -1,0 +1,67 @@
+GRADE LENS v1.2 - STUDENT PERFORMANCE PREDICTION SYSTEM
+=====================================================
+OFFLINE COLLEGE DEMONSTRATION - WINDOWS
+
+QUICK START (no commands, no installation, no internet):
+1. Download GradeLens_Offline_Project.zip to the teacher's laptop or USB drive.
+2. Right-click the ZIP and select Extract All. Finish extracting the entire folder.
+3. Open the extracted folder, then double-click START_GRADELENS.bat.
+   Or right-click index.html > Open with > Google Chrome / Microsoft Edge.
+4. The dashboard opens and the 20-student model trains in the browser.
+   Do not open index.html directly from inside the ZIP.
+   Keep index.html, app.js, model.js, samples.js and styles.css together.
+
+COMMAND PROMPT METHOD (Windows):
+1. Open the extracted folder in File Explorer.
+2. Click the address bar, type cmd, then press Enter.
+3. In the Command Prompt, run:
+   dir
+   start "" index.html
+   This works without Python, Node.js, npm or an internet connection.
+
+OPTIONAL LOCAL SERVER (only if Python is already installed):
+Run these commands from the extracted folder in Command Prompt:
+   py --version
+   py -m http.server 8000 --bind 127.0.0.1
+Open Chrome or Edge and visit:
+   http://127.0.0.1:8000
+To stop the server, press Ctrl+C in Command Prompt.
+If py is unavailable but python is installed:
+   python -m http.server 8000 --bind 127.0.0.1
+If neither is installed, use the no-install index.html method.
+The server just serves files; it is not required for the ML algorithm.
+
+OPTIONAL MODEL TEST (only if Node.js is installed):
+   node --version
+   node test-model.cjs
+Expected result: PASS: 20 named unique students, 10/10 gender balance,
+16/4 disjoint split, repeatable coefficients and metrics, bounded
+predictions and sorted ranking.
+No npm install is needed.
+
+TEACHER DEMO ORDER (3-5 minutes):
+1. Overview - 20 records, 4 held out for testing, R2 0.993, MAE 1.20.
+2. Dataset - 10 girls and 10 boys, 16 training and 4 testing records.
+3. Demo Students - click Predict beside Meera Patel; score is 27.6.
+4. Change attendance from 30 to 40, leave other values unchanged,
+   then click Predict final score. The new prediction is 29.8.
+5. Model Evaluation - MAE 1.20, RMSE 1.48, R2 0.993.
+   R2 is not 99.3% accuracy.
+6. Project Report and Viva Preparation.
+7. Open the included English PDF for full explanations and 23 viva Q&A.
+
+FILES:
+- index.html, app.js, styles.css, model.js, samples.js: working website
+- synthetic_dataset.csv and named_demo_predictions.csv: 20 records
+- test-model.cjs: optional model test
+- START_GRADELENS.bat: one-click launcher in default browser
+- gradelens-source.zip: original source archive for the on-site download
+- GradeLens_A-to-Z_Viva_Guide_English.pdf: full English viva guide
+- README.md: technical project notes
+
+IMPORTANT:
+Every student record and target score is fictional. The small test
+set is illustrative, not evidence of real-world performance.
+This package needs no login, server, external libraries, database,
+API key, Python, or Node.js for normal offline operation.
+If the laptop blocks batch files, simply open index.html in Chrome.

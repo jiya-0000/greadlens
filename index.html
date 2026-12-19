@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GradeLens is a transparent machine-learning student performance prediction internship project.">
+<title>GradeLens | Student Performance Prediction</title>
+<link rel="stylesheet" href="styles.css">
+<script src="model.js" defer></script><script src="samples.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="logo" href="#dashboard" aria-label="GradeLens home"><span class="logomark"><span></span><span></span><span></span></span><div><strong>GradeLens</strong><small>Learning analytics</small></div></a>
+  <nav aria-label="Main navigation">
+    <span class="nav-label">WORKSPACE</span>
+    <a href="#dashboard" data-page="dashboard" class="nav-item"><span class="navicon">◫</span> Overview</a>
+    <a href="#predict" data-page="predict" class="nav-item"><span class="navicon">◎</span> New prediction</a>
+    <a href="#samples" data-page="samples" class="nav-item"><span class="navicon">≡</span> Demo students</a>
+    <a href="#dataset" data-page="dataset" class="nav-item"><span class="navicon">▤</span> Dataset</a>
+    <a href="#model" data-page="model" class="nav-item"><span class="navicon">⌁</span> Model evaluation</a>
+    <span class="nav-label second">PROJECT</span>
+    <a href="#report" data-page="report" class="nav-item"><span class="navicon">▧</span> Project report</a>
+    <a href="#viva" data-page="viva" class="nav-item"><span class="navicon">?</span> Viva preparation</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="mini-brand"><span class="model-dot"></span> Model ready</div><p>Academic demonstration<br>Multiple linear regression</p><small>Version 1.2 · Internship project</small></div>
+</aside>
+<div class="main">
+  <header class="topbar"><div class="breadcrumbs"><span>GradeLens</span><span class="slash">/</span><strong id="breadcrumb">Overview</strong></div><div class="header-right"><span class="demo-pill"><i></i> Synthetic data</span><button class="button small secondary" id="source-btn" type="button">Download source</button></div></header>
+  <main id="content" tabindex="-1"></main>
+  <footer>GradeLens · Machine learning internship project <span>Demo only — not for academic decisions</span></footer>
+</div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
